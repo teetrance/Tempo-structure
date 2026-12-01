@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore how Tempo moves from a founder’s idea to a live business intelligence application using AI, GitHub, and Vercel.">
+  <meta name="theme-color" content="#10091b">
+  <title>Building Tempo | Development Ecosystem</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="ecosystem.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="site-mark" href="#top" aria-label="Tempo Structure home">
+        <img src="assets/wordmark-dark.webp" alt="" width="86" height="24">
+        <span>Structure</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#ecosystem">Ecosystem</a>
+          <a href="#feature">Feature walkthrough</a>
+          <a href="#stack">Technology</a>
+          <a href="#identity">Brand identity</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Development ecosystem</p>
+          <h1 id="hero-title">Building<br>
+          <em>Tempo<span>.</span></em></h1>
+          <p class="hero-subtitle">From business idea to live software, powered by AI.</p>
+          <p class="hero-intro">Tempo combines a founder’s business expertise, AI coding tools, and cloud infrastructure to build a business intelligence and operations platform.</p>
+          <a class="button" href="#ecosystem">Explore the ecosystem</a>
+        </div>
+        <figure class="hero-art">
+          <img class="hero-wave" src="assets/wave.webp" alt="" fetchpriority="high">
+          <img class="hero-lockup" src="assets/lockup.webp" alt="Tempo. Your business, in sync." fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section wrap" id="ecosystem" aria-labelledby="ecosystem-title">
+      <div class="section-heading">
+        <p class="eyebrow">The workflow</p>
+        <h2 id="ecosystem-title">How the pieces fit.</h2>
+        <p>Two ways to get work done, one engineering workflow. Select a person, tool, or environment to see what it does and how it fits.</p>
+      </div>
+      <div class="ecosystem-grid">
+        <div class="map" aria-label="Development and release flow">
+          <button class="node" type="button" data-platform="founder" aria-pressed="true" aria-controls="platform-founder"><span class="node-icon"><span aria-hidden="true">◎</span></span><span><strong>Founder &amp; Product Owner</strong><small>Vision, priorities, and approvals</small></span></button><div class="map-fork" aria-hidden="true"></div>
+          <div class="map-tracks">
+            <div><button class="node" type="button" data-platform="chatgpt" aria-pressed="false" aria-controls="platform-chatgpt"><span class="node-icon"><img src="assets/openai.svg" alt="" width="24" height="24"></span><span><strong>ChatGPT</strong><small>Strategy &amp; requirements</small></span></button><div class="map-line" aria-hidden="true"></div><button class="node" type="button" data-platform="codex" aria-pressed="false" aria-controls="platform-codex"><span class="node-icon"><img src="assets/openai.svg" alt="" width="24" height="24"></span><span><strong>Codex</strong><small>AI software engineering</small></span></button></div>
+            <div><button class="node" type="button" data-platform="grokbot" aria-pressed="false" aria-controls="platform-grokbot"><span class="node-icon"><img src="assets/grok.svg" alt="" width="24" height="24"></span><span><strong>Grokbot</strong><small>Planning &amp; coordination</small></span></button><div class="map-line" aria-hidden="true"></div><button class="node" type="button" data-platform="cursor" aria-pressed="false" aria-controls="platform-cursor"><span class="node-icon"><img src="assets/cursor.svg" alt="" width="24" height="24"></span><span><strong>Cursor</strong><small>AI software engineering</small></span></button></div>
+          </div>
+          <div class="map-fork merge" aria-hidden="true"></div>
+          <p class="allocation">The founder can assign either coding agent across the full application based on usage, cost, capabilities, performance, and priorities.</p>
+          <button class="node" type="button" data-platform="github" aria-pressed="false" aria-controls="platform-github"><span class="node-icon"><img src="assets/github.svg" alt="" width="24" height="24"></span><span><strong>GitHub</strong><small>Shared code &amp; change history</small></span></button>
+          <div class="branch-strip" aria-label="Example branch names"><code>codex/…</code><code>main</code><code>cursor/…</code></div>
+          <div class="map-line" aria-hidden="true"></div><button class="node" type="button" data-platform="preview" aria-pressed="false" aria-controls="platform-preview"><span class="node-icon"><img src="assets/vercel.svg" alt="" width="24" height="24"></span><span><strong>Vercel Preview</strong><small>Test on a separate website</small></span></button><div class="map-line" aria-hidden="true"></div><button class="node" type="button" data-platform="approval" aria-pressed="false" aria-controls="platform-approval"><span class="node-icon"><span aria-hidden="true">✓</span></span><span><strong>Founder Review &amp; Approval</strong><small>Human decision before release</small></span></button><div class="map-line" aria-hidden="true"></div><button class="node" type="button" data-platform="production" aria-pressed="false" aria-controls="platform-production"><span class="node-icon"><img src="assets/vercel.svg" alt="" width="24" height="24"></span><span><strong>Vercel Production</strong><small>Host the approved application</small></span></button><div class="map-line" aria-hidden="true"></div><button class="node" type="button" data-platform="live" aria-pressed="false" aria-controls="platform-live"><span class="node-icon"><img src="assets/favicon.png" alt="" width="24" height="24"></span><span><strong>Live Tempo application</strong><small>Your business, in sync.</small></span></button>
+        </div>
+        <aside class="inspector" aria-label="Selected platform explanation">
+          <p class="eyebrow">Role in the workflow</p>
+          <div id="platform-details" aria-live="polite"><article id="platform-founder" class="platform-detail" ><h3>Founder &amp; Product Owner</h3><dl><dt>What it is</dt><dd>The person accountable for what Tempo builds and why.</dd><dt>What it does and why we use it</dt><dd>Brings business knowledge, sets priorities, and decides when a release is ready.</dd><dt>How it connects</dt><dd>Gives ChatGPT or Grokbot a problem to solve and reviews the resulting preview.</dd><dt>Think of it as</dt><dd>The business owner who tells the architect what the building needs to do.</dd></dl></article>
+          <article id="platform-chatgpt" class="platform-detail" hidden><h3>ChatGPT</h3><dl><dt>What it is</dt><dd>An AI assistant for turning a business problem into a clear plan.</dd><dt>What it does and why we use it</dt><dd>Helps explore ideas, design workflows, and write requirements and acceptance criteria.</dd><dt>How it connects</dt><dd>Takes direction from the founder and can hand a scoped engineering task to Codex.</dd><dt>Think of it as</dt><dd>A product advisor who helps write the construction brief.</dd></dl></article>
+          <article id="platform-grokbot" class="platform-detail" hidden><h3>Grokbot</h3><dl><dt>What it is</dt><dd>An AI planning and problem-solving resource in the founder’s workflow.</dd><dt>What it does and why we use it</dt><dd>Helps evaluate options, coordinate work, and translate business needs into engineering assignments.</dd><dt>How it connects</dt><dd>Works from the founder’s direction and can pass an assignment to Cursor.</dd><dt>Think of it as</dt><dd>A technical advisor who helps organize the work.</dd></dl></article>
+          <article id="platform-codex" class="platform-detail" hidden><h3>Codex</h3><dl><dt>What it is</dt><dd>An AI coding agent that works with a project’s files and development tools.</dd><dt>What it does and why we use it</dt><dd>Builds features, fixes bugs, and runs tests across the application.</dd><dt>How it connects</dt><dd>Takes scoped assignments and submits changes to the shared repository from a codex/ branch.</dd><dt>Think of it as</dt><dd>A construction crew that can take on different jobs on the same site.</dd></dl></article>
+          <article id="platform-cursor" class="platform-detail" hidden><h3>Cursor</h3><dl><dt>What it is</dt><dd>An AI-assisted code editor and coding agent.</dd><dt>What it does and why we use it</dt><dd>Builds features, fixes bugs, and runs tests across the application.</dd><dt>How it connects</dt><dd>Takes scoped assignments and submits changes to the same repository from a cursor/ branch.</dd><dt>Think of it as</dt><dd>A second construction crew that can pick up the same kinds of jobs.</dd></dl></article>
+          <article id="platform-github" class="platform-detail" hidden><h3>GitHub</h3><dl><dt>What it is</dt><dd>The shared home for the code, documentation, and its change history.</dd><dt>What it does and why we use it</dt><dd>Keeps everyone working from the same record. A branch gives each proposed change its own workspace.</dd><dt>How it connects</dt><dd>A pull request asks the team to review a branch. Approved changes can be merged into main, the shared baseline.</dd><dt>Think of it as</dt><dd>A master blueprint library with every revision filed in order.</dd></dl></article>
+          <article id="platform-preview" class="platform-detail" hidden><h3>Vercel Preview</h3><dl><dt>What it is</dt><dd>A temporary website built from a proposed code change.</dd><dt>What it does and why we use it</dt><dd>Gives the founder a link to try the feature and catch issues. Tempo’s preview uses synthetic data.</dd><dt>How it connects</dt><dd>GitHub supplies the code. Vercel builds it and serves it at a preview address.</dd><dt>Think of it as</dt><dd>A model home you can walk through before approving construction.</dd></dl></article>
+          <article id="platform-approval" class="platform-detail" hidden><h3>Founder Review &amp; Approval</h3><dl><dt>What it is</dt><dd>The founder’s release decision after reviewing the change.</dd><dt>What it does and why we use it</dt><dd>Keeps priorities and the decision to publish in human hands.</dd><dt>How it connects</dt><dd>The founder reviews the preview and authorizes the documented manual production release.</dd><dt>Think of it as</dt><dd>An owner signing off after a walkthrough.</dd></dl></article>
+          <article id="platform-production" class="platform-detail" hidden><h3>Vercel Production</h3><dl><dt>What it is</dt><dd>Vercel is a cloud platform that builds, deploys, and hosts websites. Production is its live environment.</dd><dt>What it does and why we use it</dt><dd>Provides a stable website for authorized users to open in a browser.</dd><dt>How it connects</dt><dd>Tempo documents a manual release after approval. GitHub keeps the approved code and history.</dd><dt>Think of it as</dt><dd>The finished building and the utilities that keep it usable.</dd></dl></article>
+          <article id="platform-live" class="platform-detail" hidden><h3>Live Tempo application</h3><dl><dt>What it is</dt><dd>The dashboard that puts business performance in one place.</dd><dt>What it does and why we use it</dt><dd>Gives authorized users a view of sales, labor, and other operational information.</dd><dt>How it connects</dt><dd>Vercel hosts the app. The app reads a checked snapshot of one location’s data.</dd><dt>Think of it as</dt><dd>The finished space where the business owner does their work.</dd></dl></article></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section why" id="why" aria-labelledby="why-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">The design decisions</p>
+          <h2 id="why-title">Why build it this way?</h2>
+          <p>ChatGPT, Grokbot, Codex, and Cursor support one product and one codebase. The founder can change assignments as the work changes.</p>
+        </div>
+        <ul class="benefits"><li><strong>Flexibility</strong><p>Move an assignment to the tool with capacity when usage limits are reached.</p></li>
+          <li><strong>Cost efficiency</strong><p>Make use of existing AI subscriptions and weigh cost before assigning work.</p></li>
+          <li><strong>Speed</strong><p>Let two scoped changes move forward independently.</p></li>
+          <li><strong>Independence</strong><p>Keep the workflow usable across more than one AI provider.</p></li>
+          <li><strong>Continuity</strong><p>Give the next agent enough context to pick up the work from shared docs and code.</p></li>
+          <li><strong>Quality control</strong><p>Run checks and use a preview to see how a change behaves.</p></li>
+          <li><strong>Accountability</strong><p>Trace changes and review decisions through GitHub history.</p></li>
+          <li><strong>Data separation</strong><p>Use synthetic data for development and demo, with private data in production.</p></li>
+          <li><strong>Scalability</strong><p>Build a shared process that can support more businesses and locations over time.</p></li>
+          <li><strong>Human oversight</strong><p>Keep the founder responsible for priorities and production release decisions.</p></li></ul>
+      </div>
+    </section>
+
+    <section class="section wrap" id="feature" aria-labelledby="feature-title">
+      <div class="section-heading">
+        <p class="eyebrow">From idea to live feature</p>
+        <h2 id="feature-title">A sales dashboard, step by step.</h2>
+        <p>Follow an illustrative release of Sales by Channel, a feature in the Tempo codebase. All examples on this page are fictional.</p>
+      </div>
+      <div class="walkthrough">
+        <ol class="step-buttons" aria-label="Feature walkthrough steps"><li><button type="button" data-step="1" aria-label="Step 1: Identify the need" aria-current=step>01</button></li>
+          <li><button type="button" data-step="2" aria-label="Step 2: Write the requirements" >02</button></li>
+          <li><button type="button" data-step="3" aria-label="Step 3: Assign the build" >03</button></li>
+          <li><button type="button" data-step="4" aria-label="Step 4: Open a feature branch" >04</button></li>
+          <li><button type="button" data-step="5" aria-label="Step 5: Test with fictional data" >05</button></li>
+          <li><button type="button" data-step="6" aria-label="Step 6: Submit for review" >06</button></li>
+          <li><button type="button" data-step="7" aria-label="Step 7: Open the preview" >07</button></li>
+          <li><button type="button" data-step="8" aria-label="Step 8: Approve the feature" >08</button></li>
+          <li><button type="button" data-step="9" aria-label="Step 9: Merge and release" >09</button></li>
+          <li><button type="button" data-step="10" aria-label="Step 10: Use it in Tempo" >10</button></li></ol>
+        <div class="step-panel" id="step-panel" aria-live="polite"><article data-example="1" ><p class="step-count">Step 1 of 10</p><h3>Identify the need</h3><p>The founder wants to see how monthly sales break down by ordering channel.</p></article>
+          <article data-example="2" hidden><p class="step-count">Step 2 of 10</p><h3>Write the requirements</h3><p>ChatGPT or Grokbot helps describe what the chart should show and how to handle months with missing data.</p></article>
+          <article data-example="3" hidden><p class="step-count">Step 3 of 10</p><h3>Assign the build</h3><p>The founder picks Codex or Cursor based on availability, cost, capabilities, and current priorities.</p></article>
+          <article data-example="4" hidden><p class="step-count">Step 4 of 10</p><h3>Open a feature branch</h3><p>The coding agent starts a separate branch and builds the chart and data changes there.</p></article>
+          <article data-example="5" hidden><p class="step-count">Step 5 of 10</p><h3>Test with fictional data</h3><p>The agent checks that channel totals and shares use the intended values with synthetic examples.</p></article>
+          <article data-example="6" hidden><p class="step-count">Step 6 of 10</p><h3>Submit for review</h3><p>A GitHub pull request shows what changed and records the tests and review discussion.</p></article>
+          <article data-example="7" hidden><p class="step-count">Step 7 of 10</p><h3>Open the preview</h3><p>Vercel generates a demo website with the change so the founder can use it in a browser.</p></article>
+          <article data-example="8" hidden><p class="step-count">Step 8 of 10</p><h3>Approve the feature</h3><p>The founder checks the feature against the requirements and decides whether to release it.</p></article>
+          <article data-example="9" hidden><p class="step-count">Step 9 of 10</p><h3>Merge and release</h3><p>The approved change joins the shared code. A separate, authorized deployment publishes it to production.</p></article>
+          <article data-example="10" hidden><p class="step-count">Step 10 of 10</p><h3>Use it in Tempo</h3><p>Once released, authorized users can view the feature with available data for their location.</p></article></div>
+        <div class="step-controls">
+          <button type="button" data-action="previous">Previous</button>
+          <button type="button" data-action="next">Next</button>
+          <button type="button" data-action="play" aria-pressed="false">Play walkthrough</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stack" id="stack" aria-labelledby="stack-title">
+      <div class="wrap detail-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Under the hood</p>
+          <h2 id="stack-title">What powers Tempo.</h2>
+          <p>The technology used by the dashboard, which is known internally as DashDataIQ.</p>
+        </div>
+        <div class="stack-list"><details><summary><span>Artificial intelligence</span><strong>ChatGPT · Grokbot</strong></summary><p>Turn business questions into decisions and buildable assignments.</p></details>
+          <details><summary><span>Software development</span><strong>Codex · Cursor · TypeScript</strong></summary><p>Coding tools implement the work. TypeScript checks what kind of information the code expects and catches many mistakes before release.</p></details>
+          <details><summary><span>Application interface</span><strong>React · Tailwind CSS</strong></summary><p>React builds reusable interface pieces. Tailwind gives them consistent layout and styling.</p></details>
+          <details><summary><span>Application logic</span><strong>Next.js · Node.js</strong></summary><p>Next.js organizes the pages and server logic. Node.js runs that JavaScript on the server and during builds.</p></details>
+          <details><summary><span>Data and validation</span><strong>JSON snapshots · DataSource · Zod</strong></summary><p>A JSON snapshot is a structured copy of business data at a point in time. DataSource gives every screen a consistent way to read it. Zod checks that it has the expected shape.</p></details>
+          <details><summary><span>Version control</span><strong>GitHub</strong></summary><p>Keeps the source and its history in one place so multiple contributors can review and combine changes.</p></details>
+          <details><summary><span>Cloud infrastructure</span><strong>Vercel</strong></summary><p>Builds the code into a website and delivers it through separate preview and production environments.</p></details></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="business-data" aria-labelledby="data-title">
+      <div class="section-heading">
+        <p class="eyebrow">Business data</p>
+        <h2 id="data-title">From records to decisions.</h2>
+        <p>Tempo reads a validated snapshot of one location’s data. An offline workbook process prepares the snapshot. The dashboard reads the finished file.</p>
+      </div>
+      <ol class="data-flow" aria-label="Business data flow">
+        <li><details open><summary>Source records</summary><p>Workbook and exported records can include sales, payroll, bank transactions, catering, and inventory or supplier invoices.</p></details></li>
+        <li><details><summary>Collect &amp; validate</summary><p>An offline process maps the workbook into a consistent format. Zod checks that the snapshot matches the expected structure.</p></details></li>
+        <li><details><summary>Store a snapshot</summary><p>Tempo reads a JSON file containing the most recently prepared data. Demo and preview use a separate synthetic fixture.</p></details></li>
+        <li><details><summary>Tempo analytics</summary><p>Dashboard pages use the same data interface to show measures and trends across sales and operations.</p></details></li>
+        <li><details><summary>Owner &amp; managers</summary><p>Authorized users can open the dashboard to review performance and decide what to investigate.</p></details></li>
+      </ol>
+      <div class="data-status">
+        <article><h3>Implemented</h3><p>Validated JSON snapshots and a shared data interface feed the analytics screens.</p></article>
+        <article><h3>Manual and snapshot-based</h3><p>Qu POS exports and Google Sheets workbook data can be prepared offline, alongside payroll, bank, catering, and inventory records.</p></article>
+        <article><h3>Planned integrations</h3><p>Automated workbook refresh, Qu POS ingestion, and catering platform feeds are roadmap items.</p></article>
+        <article><h3>Future candidates</h3><p>Toast POS, QuickBooks, direct feeds for other records, and centralized database storage are possible future additions.</p></article>
+      </div>
+    </section>
+
+    <section class="section future" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Architecture roadmap</p>
+          <h2 id="roadmap-title">Where Tempo is headed.</h2>
+          <p>The architecture can evolve as the product moves from one restaurant location to a platform for more businesses.</p>
+        </div>
+        <div class="roadmap">
+          <article><h3>Current architecture</h3><ul><li>Single-location business intelligence dashboard</li>
+          <li>Validated data snapshots</li>
+          <li>AI-assisted development and GitHub version control</li>
+          <li>Vercel hosting with an isolated synthetic preview and demo</li></ul></article>
+          <article><h3>Future vision</h3><ul><li>Multi-business and multi-location platform</li>
+          <li>Automated POS and financial integrations</li>
+          <li>Configurable permissions and centralized data infrastructure</li>
+          <li>Predictive analytics and AI-powered business insights</li>
+          <li>Commercial software subscription</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="safeguards" aria-labelledby="safeguards-title">
+      <div class="section-heading">
+        <p class="eyebrow">Development safeguards</p>
+        <h2 id="safeguards-title">How releases are controlled.</h2>
+      </div>
+      <div class="roadmap">
+        <article>
+          <h3>Verified in source and documentation</h3>
+          <ul><li>Shared GitHub repository, development docs, and branch naming for both coding tools.</li>
+          <li>Synthetic demo data and automated type, lint, test, build, and browser checks in the demo workflow.</li>
+          <li>A separate Git-connected preview and documented manual production release procedure with founder approval.</li>
+          <li>The documented Codex development workflow uses demo mode and excludes production secrets.</li></ul>
+        </article>
+        <article>
+          <h3>Requires operational verification</h3>
+          <ul><li>Technical enforcement of approval and branch protection on every production release path.</li>
+          <li>Production credential access across agent environments and confirmation of individual release approvals.</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section identity" id="identity" aria-labelledby="identity-title">
+      <div class="wrap">
+        <p class="eyebrow">Brand identity</p>
+        <h2 id="identity-title">Your business, <em>in sync.</em></h2>
+        <p class="section-intro">Tempo’s identity pairs a lowercase wordmark and violet period with a flowing waveform. The small <strong>t.</strong> carries the same identity into app icons and browser tabs.</p>
+        <figure class="brand-banner">
+          <img class="brand-wave" src="assets/wave.webp" alt="" loading="lazy">
+          <img class="brand-lockup" src="assets/lockup.webp" alt="Tempo. Your business, in sync." loading="lazy">
+        </figure>
+        <div class="brand-gallery">
+          <figure>
+            <div class="brand-tile midnight"><img src="assets/wordmark-dark.webp" alt="White Tempo wordmark with violet period" loading="lazy"></div>
+            <figcaption>Wordmark on dark</figcaption>
+          </figure>
+          <figure>
+            <div class="brand-tile light"><img src="assets/wordmark-light.webp" alt="Midnight Tempo wordmark with violet period" loading="lazy"></div>
+            <figcaption>Wordmark on light</figcaption>
+          </figure>
+          <figure>
+            <div class="brand-tile icon-set">
+              <img src="assets/icon-wave.webp" alt="Wave app icon" loading="lazy">
+              <img src="assets/icon-violet.webp" alt="Violet gradient app icon" loading="lazy">
+              <img src="assets/icon-midnight.webp" alt="Midnight outline app icon" loading="lazy">
+            </div>
+            <figcaption>App icon variants</figcaption>
+          </figure>
+        </div>
+        <a class="brand-link" href="assets/brand-sheet.webp">View the full brand asset sheet</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner">
+    <a class="site-mark" href="#top" aria-label="Tempo Structure home"><img src="assets/wordmark-dark.webp" alt="" width="86" height="24" loading="lazy"><span>Structure</span></a>
+    <a href="#top">Back to top</a>
+  </div></footer>
+</body>
+</html>
