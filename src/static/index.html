@@ -9,6 +9,7 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <script src="ecosystem.js" defer></script>
+  <script src="results.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -19,6 +20,7 @@
         <span>Structure</span>
       </a>
       <nav aria-label="Main navigation">
+        <a href="#results">Results</a>
         <a href="#ecosystem">Ecosystem</a>
           <a href="#feature">Feature walkthrough</a>
           <a href="#stack">Technology</a>
@@ -36,12 +38,114 @@
           <em>Tempo<span>.</span></em></h1>
           <p class="hero-subtitle">From business idea to live software, powered by AI.</p>
           <p class="hero-intro">Tempo combines a founder’s business expertise, AI coding tools, and cloud infrastructure to build a business intelligence and operations platform.</p>
-          <a class="button" href="#ecosystem">Explore the ecosystem</a>
+          <a class="button" href="#results">View store results</a>
+          <a class="button button-secondary" href="#ecosystem">Explore the ecosystem</a>
         </div>
         <figure class="hero-art">
           <img class="hero-wave" src="assets/wave.webp" alt="" fetchpriority="high">
           <img class="hero-lockup" src="assets/lockup.webp" alt="Tempo. Your business, in sync." fetchpriority="high">
         </figure>
+      </div>
+    </section>
+
+    <section class="section results" id="results" aria-labelledby="results-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Store results</p>
+          <h2 id="results-title">Pokeworks Greenwood Village.</h2>
+          <p>Verified operating results for <span data-result="store">Pokeworks Denver - Belleview Promenade (CO001), Greenwood Village, CO</span>. Data through <span data-result="through">December 28, 2026</span>, refreshed <span data-result="refreshed">December 29, 2026</span>. Figures below come from the store’s checked snapshot.</p>
+        </div>
+        <p class="results-status" data-results-status hidden></p>
+        <div class="results-cards">
+          <article>
+            <p class="results-kicker">2026 POS net sales</p>
+            <p class="results-value" data-result="pos-net">—</p>
+            <p class="results-note">January 1 through December 28, 2026</p>
+          </article>
+          <article>
+            <p class="results-kicker">Year-over-year growth</p>
+            <p class="results-value" data-result="yoy">—</p>
+            <p class="results-note">POS net vs. January 1–December 28, 2025</p>
+          </article>
+          <article>
+            <p class="results-kicker">Actual progress to <span data-result="goal">$2,000,000</span></p>
+            <p class="results-value" data-result="actual-progress">—</p>
+            <p class="results-note">2026 year-to-date POS net sales ÷ goal</p>
+            <span class="results-progress" aria-hidden="true"><span data-bar="actual"></span></span>
+          </article>
+          <article>
+            <p class="results-kicker">Forecast progress to goal</p>
+            <p class="results-value" data-result="forecast-progress">—</p>
+            <p class="results-note">Full-year forecast <span data-result="forecast-amount">—</span> ÷ goal</p>
+            <span class="results-progress is-forecast" aria-hidden="true"><span data-bar="forecast"></span></span>
+          </article>
+          <article>
+            <p class="results-kicker">Transactions</p>
+            <p class="results-value" data-result="transactions">—</p>
+            <p class="results-note">2026 POS transactions through December 28</p>
+          </article>
+          <article>
+            <p class="results-kicker">Average ticket</p>
+            <p class="results-value" data-result="avg-ticket">—</p>
+            <p class="results-note">POS net sales ÷ transactions</p>
+          </article>
+          <article>
+            <p class="results-kicker">OS net sales</p>
+            <p class="results-value" data-result="os-net">—</p>
+            <p class="results-note">Includes catering; 2026 through December 28</p>
+          </article>
+        </div>
+
+        <div class="results-block">
+          <h3>Annual POS net sales</h3>
+          <p class="results-lead">2023 is a partial year because the store opened January 18. 2026 is shown through December 28.</p>
+          <div class="results-bars" data-annual-chart aria-hidden="true"></div>
+          <div class="results-table-wrap">
+            <table class="results-table">
+              <caption>Annual sales by year</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Year</th>
+                  <th scope="col">POS net sales</th>
+                  <th scope="col">OS net sales</th>
+                </tr>
+              </thead>
+              <tbody data-annual-body></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="results-block">
+          <h3>2026 monthly operating results</h3>
+          <p class="results-lead">Sales are POS net. COGS, labor, prime cost, and net cash flow are cash-basis figures from the cash flow statement. They are not P&amp;L profit. Cost percentages divide by cash flow from sales. December is through December 28.</p>
+          <div class="results-months" data-monthly-chart aria-label="2026 monthly POS net sales"></div>
+          <p class="results-scroll-hint">Scroll sideways to see costs, cash flow, and labor hours.</p>
+          <div class="results-table-wrap">
+            <table class="results-table results-table-wide">
+              <caption>2026 monthly sales, cash-basis costs, net cash flow, and labor hours</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Month</th>
+                  <th scope="col">POS net sales</th>
+                  <th scope="col">COGS (cash)</th>
+                  <th scope="col">COGS %</th>
+                  <th scope="col">Labor (cash)</th>
+                  <th scope="col">Labor %</th>
+                  <th scope="col">Prime cost %</th>
+                  <th scope="col">Net cash flow</th>
+                  <th scope="col">Cash flow margin</th>
+                  <th scope="col">Labor hours</th>
+                </tr>
+              </thead>
+              <tbody data-monthly-body></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="results-footnotes">
+          <h3>Notes on periods and data gaps</h3>
+          <ol data-footnotes></ol>
+        </div>
       </div>
     </section>
 
@@ -243,6 +347,25 @@
           </figure>
         </div>
         <a class="brand-link" href="assets/brand-sheet.webp">View the full brand asset sheet</a>
+      </div>
+    </section>
+    <section class="section wrap visit" id="visit" aria-labelledby="visit-title">
+      <p class="eyebrow">See it live</p>
+      <h2 id="visit-title">The public Tempo site.</h2>
+      <div class="visit-grid">
+        <div class="visit-copy">
+          <p id="visit-tempo-copy">You've walked through the ecosystem, the structure, the branding, the decision tree, and the steps. Now see it come to life on the public site we built.</p>
+          <a class="button" href="https://tempo-editorial.vercel.app/#demo-video">Visit the Tempo site</a>
+        </div>
+        <a class="visit-preview" href="https://tempo-editorial.vercel.app/#demo-video" aria-label="Visit the Tempo site">
+          <span class="visit-window">
+            <span class="visit-toolbar">
+              <span class="visit-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="visit-url"></span>
+            </span>
+            <img src="assets/tempo-editorial-preview.webp" alt="" width="1800" height="981" loading="lazy">
+          </span>
+        </a>
       </div>
     </section>
   </main>
